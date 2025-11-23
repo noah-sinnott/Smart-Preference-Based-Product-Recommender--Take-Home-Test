@@ -1,0 +1,124 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "ThinkBook Pro X1",
+      "category": "laptop",
+      "price": 899,
+      "usage": "professional",
+      "performance": "high",
+      "portability": "medium",
+      "budget": "mid-range",
+      "purpose": "work",
+      "description": "Powerful business laptop with excellent build quality and reliable performance for professionals who need a workhorse machine."
+    },
+    {
+      "id": 2,
+      "name": "UltraSlim Air",
+      "category": "laptop",
+      "price": 1299,
+      "usage": "professional",
+      "performance": "medium",
+      "portability": "high",
+      "budget": "premium",
+      "purpose": "travel",
+      "description": "Incredibly lightweight ultrabook perfect for frequent travelers who prioritize portability without sacrificing too much power."
+    },
+    {
+      "id": 3,
+      "name": "GameForce RTX Elite",
+      "category": "laptop",
+      "price": 1899,
+      "usage": "gaming",
+      "performance": "high",
+      "portability": "low",
+      "budget": "premium",
+      "purpose": "gaming",
+      "description": "High-performance gaming laptop with the latest RTX graphics card, designed for gamers who demand maximum frame rates and stunning visuals."
+    },
+    {
+      "id": 4,
+      "name": "StudentBook Lite",
+      "category": "laptop",
+      "price": 499,
+      "usage": "casual",
+      "performance": "low",
+      "portability": "high",
+      "budget": "budget",
+      "purpose": "study",
+      "description": "Affordable and portable laptop ideal for students who need a reliable device for note-taking, research, and everyday tasks."
+    },
+    {
+      "id": 5,
+      "name": "CreatorStation Pro",
+      "category": "laptop",
+      "price": 2499,
+      "usage": "professional",
+      "performance": "high",
+      "portability": "low",
+      "budget": "premium",
+      "purpose": "work",
+      "description": "Powerhouse laptop for content creators with exceptional display quality and processing power for video editing, 3D rendering, and design work."
+    },
+    {
+      "id": 6,
+      "name": "EverydayBook Plus",
+      "category": "laptop",
+      "price": 699,
+      "usage": "casual",
+      "performance": "medium",
+      "portability": "medium",
+      "budget": "mid-range",
+      "purpose": "general",
+      "description": "Well-rounded laptop for everyday computing needs, offering a great balance of performance, portability, and value for general users."
+    },
+    {
+      "id": 7,
+      "name": "GameRanger Mobile",
+      "category": "laptop",
+      "price": 1399,
+      "usage": "gaming",
+      "performance": "medium",
+      "portability": "high",
+      "budget": "mid-range",
+      "purpose": "gaming",
+      "description": "Portable gaming laptop that doesn't compromise on gaming capability while remaining easy to carry for LAN parties and travel."
+    },
+    {
+      "id": 8,
+      "name": "BudgetBook Essential",
+      "category": "laptop",
+      "price": 349,
+      "usage": "casual",
+      "performance": "low",
+      "portability": "medium",
+      "budget": "budget",
+      "purpose": "general",
+      "description": "Entry-level laptop perfect for basic computing tasks like web browsing, email, and document editing at an unbeatable price point."
+    },
+    {
+      "id": 9,
+      "name": "WorkStation Ultra",
+      "category": "laptop",
+      "price": 2199,
+      "usage": "professional",
+      "performance": "high",
+      "portability": "low",
+      "budget": "premium",
+      "purpose": "work",
+      "description": "Professional-grade mobile workstation designed for engineers and data scientists who need desktop-class performance on the go."
+    },
+    {
+      "id": 10,
+      "name": "TravelMate Slim",
+      "category": "laptop",
+      "price": 799,
+      "usage": "professional",
+      "performance": "medium",
+      "portability": "high",
+      "budget": "mid-range",
+      "purpose": "travel",
+      "description": "Lightweight business laptop with excellent battery life, perfect for professionals who are always on the move."
+    }
+  ]
+}

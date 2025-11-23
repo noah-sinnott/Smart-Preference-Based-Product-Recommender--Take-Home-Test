@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Smart Laptop Recommender</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="page">
+    <div class="container">
+    <header>
+      <h1>Smart Laptop Recommender</h1>
+      <p class="subtitle">Find your perfect laptop based on your preferences</p>
+    </header>
+
+    <main>
+      <form id="preference-form" class="preference-form">
+        <div class="form-group">
+          <label for="usage">Usage Type</label>
+          <select id="usage" name="usage" required>
+            <option value="">Select usage type...</option>
+            <option value="casual">Casual</option>
+            <option value="professional">Professional</option>
+            <option value="gaming">Gaming</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="performance">Performance Level</label>
+          <select id="performance" name="performance" required>
+            <option value="">Select performance...</option>
+            <option value="low">Low (Basic tasks)</option>
+            <option value="medium">Medium (Balanced)</option>
+            <option value="high">High (Power user)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="portability">Portability</label>
+          <select id="portability" name="portability" required>
+            <option value="">Select portability...</option>
+            <option value="low">Low (Desktop replacement)</option>
+            <option value="medium">Medium (Occasional travel)</option>
+            <option value="high">High (Ultra-portable)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="budget">Budget Range</label>
+          <select id="budget" name="budget" required>
+            <option value="">Select budget...</option>
+            <option value="budget">Budget ($300-$600)</option>
+            <option value="mid-range">Mid-Range ($700-$1500)</option>
+            <option value="premium">Premium ($1500+)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="purpose">Primary Purpose</label>
+          <select id="purpose" name="purpose" required>
+            <option value="">Select purpose...</option>
+            <option value="general">General Use</option>
+            <option value="work">Work/Business</option>
+            <option value="gaming">Gaming</option>
+            <option value="study">Study/Education</option>
+            <option value="travel">Travel</option>
+          </select>
+        </div>
+
+        <button type="submit" class="submit-btn">Get Recommendation</button>
+      </form>
+
+      <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Analyzing your preferences...</p>
+      </div>
+
+      <div id="result" class="result hidden">
+        <h2>Your Perfect Match</h2>
+        <div class="recommendation-card">
+          <div class="product-header">
+            <h3 id="product-name"></h3>
+            <span id="match-badge" class="match-badge"></span>
+          </div>
+          <p class="product-price">£<span id="product-price"></span></p>
+          <p id="product-description" class="product-description"></p>
+          <div class="reasoning">
+            <strong>Why this laptop?</strong>
+            <p id="product-reasoning"></p>
+          </div>
+          <button id="try-again-btn" class="secondary-btn">Try Different Preferences</button>
+        </div>
+      </div>
+
+      <div id="error" class="error hidden">
+        <p id="error-message"></p>
+        <button id="retry-btn" class="secondary-btn">Try Again</button>
+      </div>
+    </main>
+
+  </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
